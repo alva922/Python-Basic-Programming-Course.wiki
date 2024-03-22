@@ -15,3 +15,4 @@ Welcome to the Python-Basic-Programming-Course wiki!
 * Wide Range of Libraries
 
 * Machine Learning (ML)
+![python_guide_all](https://github.com/alva922/Python-Basic-Programming-Course/assets/102867612/a2ab6d2f-d02d-4df5-9a6d-5a12f52901ef)
