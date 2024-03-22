@@ -1,4 +1,6 @@
 Welcome to the Python-Basic-Programming-Course wiki!
+[Part 1: Basic Python Programming](https://wp.me/pdMwZd-8pn)
+[Part 2: 100 Basic Python Codes](https://wp.me/pdMwZd-8HS)
 
 This guide introduces the reader informally to the basic concepts and features of the Python programming language from scratch.
 
@@ -15,6 +17,44 @@ Python is an open-source, cost-free programming language. It is utilized in seve
 Python has many third-party libraries that can be used to make its functionality easier. These libraries cover many domains, for example, web development, scientific computing, data analysis, and more.
 
 If you find that you do not have Python installed on your computer, then you can download it for free from the following website: https://www.python.org/
+
+## Table of Contents
+
+[Why Python?](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#why-python)
+
+[Installing Jupyter/Anaconda IDE](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#installing-jupyter-anaconda-ide)
+
+[Getting Started](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#getting-started)
+
+[Declaring Variables](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#declaring-variables)
+
+[Using Strings](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#using-strings)
+
+[Boolean Values & Operators](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#boolean-values-operators)
+
+[Lists](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#lists)
+
+[Tuples](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#tuples)
+
+[Sets](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#sets)
+
+[Dictionaries](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#dictionaries)
+
+[Arrays](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#arrays)
+
+[Loops ](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#loops)
+
+[Conditionals](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#conditionals)
+
+[Functions](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#functions)
+
+[Modules](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#modules)
+
+[Conclusions](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#conclusions)
+
+[The Road Ahead](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#the-road-ahead)
+
+[References](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#references)
 
 ## **Why Python?**
 
