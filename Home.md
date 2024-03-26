@@ -28,11 +28,25 @@ If you find that you do not have Python installed on your computer, then you can
 
 [Declaring Variables](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#declaring-variables)
 
+In Python, variables are created when you assign a value to it
+
 [Using Strings](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#using-strings)
+
+[Strings](https://www.geeksforgeeks.org/python-string/) are Arrays. Like many other popular programming languages, strings in Python are arrays of bytes representing Unicode characters. A String is a data structure in Python that represents a sequence of characters. Strings are used widely in many different applications, such as storing and manipulating text data, representing names, addresses, and other types of data that can be represented as text.
 
 [Boolean Values & Operators](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#boolean-values-operators)
 
+The [Python Boolean](https://realpython.com/python-boolean/) type is one of Python’s built-in data types. It’s used to represent the truth value of an expression. [Booleans](https://www.w3schools.com/python/python_booleans.asp) represent one of two values: True or False:
+Input: 1==1
+Output: True 
+
+Input: 2<1 
+Output: False
+
 [Lists](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#lists)
+
+A [list](https://www.digitalocean.com/community/tutorials/understanding-lists-in-python-3) is a data structure in Python that is a mutable, or changeable, ordered sequence of elements. Each element or value that is inside of a list is called an item. Just as [strings](https://www.digitalocean.com/community/tutorial_series/working-with-strings-in-python-3) are defined as characters between quotes, lists are defined by having values between square brackets [ ].
+Lists are great to use when you want to work with many related values (your assortment of files, your song playlists, your browser bookmarks, your emails, the collection of videos, etc.). They enable you to keep data together that belongs together, condense your code, and perform the same methods and operations on multiple values at once.
 
 [Tuples](https://github.com/alva922/Python-Basic-Programming-Course/wiki/Home/_edit#tuples)
 
